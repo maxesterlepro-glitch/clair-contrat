@@ -2,10 +2,14 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { ContractAnalysisResult } from '@/types/analysis.types';
 
-const supabaseAdmin = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!
-);
+function getSupabaseAdmin() {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) {
+    throw new Error("Configuration Supabase manquante (NEXT_PUBLIC_SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY)");
+  }
+  return createClient(url, key);
+}
 
 export async function POST(req: NextRequest) {
   try {
@@ -13,7 +17,7 @@ export async function POST(req: NextRequest) {
     if (!authHeader) return NextResponse.json({ error: 'Non authentifié' }, { status: 401 });
 
     const token = authHeader.replace('Bearer ', '');
-    const { data: { user }, error: authError } = await supabaseAdmin.auth.getUser(token);
+    const { data: { user }, error: authError } = await getSupabaseAdmin().auth.getUser(token);
     if (authError || !user) return NextResponse.json({ error: 'Session invalide' }, { status: 401 });
 
     const { filePaths = [], linkOrText = '' } = await req.json();
@@ -21,7 +25,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Ajoutez un fichier ou un texte.' }, { status: 400 });
     }
 
-    const { data: profile } = await supabaseAdmin
+    const { data: profile } = await getSupabaseAdmin()
       .from('profiles')
       .select('credits_balance')
       .eq('id', user.id)
@@ -31,7 +35,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Crédits insuffisants' }, { status: 402 });
     }
 
-    const { data: contract, error: insertError } = await supabaseAdmin
+    const { data: contract, error: insertError } = await getSupabaseAdmin()
       .from('contracts')
       .insert({
         user_id: user.id,
@@ -48,7 +52,7 @@ export async function POST(req: NextRequest) {
     const parts: Array<Record<string, unknown>> = [];
 
     for (const path of filePaths) {
-      const { data: fileBlob, error: downloadError } = await supabaseAdmin.storage
+      const { data: fileBlob, error: downloadError } = await getSupabaseAdmin().storage
         .from('contracts-docs')
         .download(path);
       if (downloadError || !fileBlob) throw new Error(`Impossible de lire : ${path}`);
@@ -164,12 +168,12 @@ Analyse ce document et réponds UNIQUEMENT avec un objet JSON valide respectant 
     const cleanedJson = jsonMatch ? jsonMatch[0] : rawText;
     const result: ContractAnalysisResult = JSON.parse(cleanedJson);
 
-    await supabaseAdmin.rpc('consume_one_credit', {
+    await getSupabaseAdmin().rpc('consume_one_credit', {
       p_user_id: user.id,
       p_contract_id: contract.id,
     });
 
-    await supabaseAdmin
+    await getSupabaseAdmin()
       .from('contracts')
       .update({
         title: result.documentTitle,
