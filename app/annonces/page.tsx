@@ -33,10 +33,10 @@ export default function AnnoncesPage() {
         body: JSON.stringify({ category, price, adText }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || 'Erreur lors de l’analyse');
+      if (!res.ok) throw new Error(data.error || "Erreur lors de l’analyse");
       setResult(data.result);
     } catch (e: unknown) {
-      setError(e instanceof Error ? e.message : 'Erreur lors de l’inspection');
+      setError(e instanceof Error ? e.message : "Erreur lors de l’inspection");
     } finally {
       setLoading(false);
     }
@@ -49,7 +49,7 @@ export default function AnnoncesPage() {
       <main className="max-w-4xl mx-auto px-4 pt-8 space-y-6">
         <div className="bg-gradient-to-r from-indigo-600 to-blue-600 text-white p-6 sm:p-8 rounded-3xl shadow-xl">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-extrabold uppercase">
-            <Sparkles className="w-3.5 h-3.5" /> Univers ClairCheck — Avant l&apos;achat
+            <Sparkles className="w-3.5 h-3.5" /> Univers Vig'Check — Avant l&apos;achat
           </span>
           <h1 className="text-2xl sm:text-3xl font-black mt-2">
             Inspecteur d&apos;Annonces Auto & Immobilier
@@ -117,7 +117,7 @@ export default function AnnoncesPage() {
               onChange={(e) => setAdText(e.target.value)}
               placeholder={
                 category === 'auto'
-                  ? 'Ex : Peugeot 208 1.2 PureTech 110ch 2018, 92 000 km, suivi garage, vendue en l’état sans CT...'
+                  ? "Ex : Peugeot 208 1.2 PureTech 110ch 2018, 92 000 km, suivi garage, vendue en l’état sans CT..."
                   : 'Ex : T2 42m² refait à neuf, DPE E, charges 150€/mois, bail meublé...'
               }
               className="w-full p-4 rounded-2xl border border-slate-200 bg-slate-50 text-sm"

@@ -35,7 +35,7 @@ export default function CoffrePage() {
       const uid = session?.user?.id || 'guest';
       setUserId(uid);
 
-      const saved = localStorage.getItem(`claircontrat_warranties_${uid}`);
+      const saved = localStorage.getItem(`vigia_warranties_${uid}`);
       if (saved) {
         const parsed: WarrantyItem[] = JSON.parse(saved);
         setItems(parsed);
@@ -56,7 +56,7 @@ export default function CoffrePage() {
 
   const saveItems = (nextList: WarrantyItem[]) => {
     setItems(nextList);
-    localStorage.setItem(`claircontrat_warranties_${userId}`, JSON.stringify(nextList));
+    localStorage.setItem(`vigia_warranties_${userId}`, JSON.stringify(nextList));
   };
 
   const addItem = (e: React.FormEvent) => {
@@ -86,7 +86,7 @@ export default function CoffrePage() {
   };
 
   const savLetter = selected
-    ? `${userHeader}Objet : Mise en demeure d'appliquer la Garantie Légale de Conformité (24 mois) — ${selected.product}\nLRAR — Articles L217-3 à L217-20 du Code de la consommation\n\nMadame, Monsieur (${selected.store}),\n\nMon produit « ${selected.product} » acquis le ${selected.purchaseDate} (${selected.price}) présente un défaut de conformité apparu dans le délai légal de 24 mois.\n\nConformément à l'article L217-7 du Code de la consommation, tout défaut apparaissant dans un délai de 24 mois à compter de la délivrance du bien est présumé exister au moment de la délivrance, sans que j'aie à en rapporter la preuve technique.\n\nEn application de l'article L217-8, je vous mets en demeure de procéder sans aucun frais (ni de pièces, ni de main-d'œuvre, ni d'expédition) à la réparation ou au remplacement à neuf de mon bien sous 30 jours, ou à défaut, à son remboursement intégral.\n\nFait le ${"13/11/2026"}`
+    ? `${userHeader}Objet : Mise en demeure d"appliquer la Garantie Légale de Conformité (24 mois) — ${selected.product}\nLRAR — Articles L217-3 à L217-20 du Code de la consommation\n\nMadame, Monsieur (${selected.store}),\n\nMon produit « ${selected.product} » acquis le ${selected.purchaseDate} (${selected.price}) présente un défaut de conformité apparu dans le délai légal de 24 mois.\n\nConformément à l’article L217-7 du Code de la consommation, tout défaut apparaissant dans un délai de 24 mois à compter de la délivrance du bien est présumé exister au moment de la délivrance, sans que j"aie à en rapporter la preuve technique.\n\nEn application de l'article L217-8, je vous mets en demeure de procéder sans aucun frais (ni de pièces, ni de main-d'œuvre, ni d'expédition) à la réparation ou au remplacement à neuf de mon bien sous 30 jours, ou à défaut, à son remboursement intégral.\n\nFait le ${"13/11/2026"}`
     : '';
 
   return (

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect } from "react";
 import { createBrowserClient } from '@supabase/ssr';
 import Navbar from '@/components/Navbar';
 import { KeyRound, Check, Copy, AlertTriangle, Calculator, ShieldCheck, Building2 } from 'lucide-react';
@@ -17,7 +17,7 @@ const COMMON_CLAIMS: DeductionItem[] = [
     id: 'peinture',
     label: 'Peinture jaunie / papier peint défraîchi par le temps',
     amount: 450,
-    lawExplanation: 'Illégal (Décret n° 2016-382) : l’usure normale et le jaunissement liés au temps relèvent de la vétusté à la charge exclusive du bailleur.',
+    lawExplanation: "Illégal (Décret n° 2016-382) : l’usure normale et le jaunissement liés au temps relèvent de la vétusté à la charge exclusive du bailleur.",
   },
   {
     id: 'chevilles',
@@ -29,17 +29,19 @@ const COMMON_CLAIMS: DeductionItem[] = [
     id: 'menage',
     label: 'Forfait ménage facturé sans devis ni facture acquittée',
     amount: 220,
-    lawExplanation: 'Illégal (Art. 22 Loi du 6 juillet 1989) : aucune retenue forfaitaire n’est valable sans justificatif (devis ou facture) ET différence explicite entre l’état des lieux d’entrée et de sortie.',
+    lawExplanation: "Illégal (Art. 22 Loi du 6 juillet 1989) : aucune retenue forfaitaire n’est valable sans justificatif (devis ou facture) ET différence explicite entre l’état des lieux d’entrée et de sortie.",
   },
   {
     id: 'joints',
     label: 'Remplacement des joints silicone salle de bain',
     amount: 95,
-    lawExplanation: 'Contesté si l’état des lieux d’entrée ne mentionnait pas des joints neufs ou si aucune facture d’artisan n’est produite.',
+    lawExplanation: "Contesté si l’état des lieux d’entrée ne mentionnait pas des joints neufs ou si aucune facture d’artisan n’est produite.",
   },
 ];
 
 export default function CautionPage() {
+  const [todayStr, setTodayStr] = useState("");
+  useEffect(() => { setTodayStr(todayStr); }, []);
   const [depositPaid, setDepositPaid] = useState<number>(800);
   const [monthlyRent, setMonthlyRent] = useState<number>(800);
   const [yearsInFlat, setYearsInFlat] = useState<number>(3);
@@ -74,7 +76,7 @@ export default function CautionPage() {
   const latePenalty = monthsLate * (monthlyRent * 0.1);
   const totalToRecover = depositPaid + latePenalty;
 
-  const letterText = `${userHeader}Objet : Mise en demeure de restituer le dépôt de garantie (${totalToRecover.toFixed(0)} €) — Application de la vétusté et pénalité légale\nLRAR — Article 22 de la Loi n° 89-462 du 6 juillet 1989\n\nMadame, Monsieur,\n\nJe conteste formellement la retenue de ${abusiveTotal} € opérée sur mon dépôt de garantie de ${depositPaid} € après ${yearsInFlat} an(s) d'occupation.\n\n1. Sur la vétusté et les retenues infondées :\n${selectedClaims.map((c) => `- ${c.label} (${c.amount} €) : ${c.lawExplanation}`).join('\n')}\nDe surcroît, après ${yearsInFlat} années d'occupation, un abattement de vétusté de ${vetusteDiscount} % s'applique de plein droit.\n\n2. Sur la majoration légale de retard :\nConformément à l'article 22 alinéa 7 de la loi du 6 juillet 1989, tout retard de restitution entraîne une majoration de 10 % du loyer hors charges (${monthlyRent} €) par mois de retard commencé, soit +${latePenalty.toFixed(0)} € pour ${monthsLate} mois.\n\nJe vous mets donc en demeure de me virer la somme totale de ${totalToRecover.toFixed(0)} € sous 8 jours, avant saisine de la Commission Départementale de Conciliation et du Juge des contentieux de la protection.\n\nFait le ${"13/11/2026"}`;
+  const letterText = `${userHeader}Objet : Mise en demeure de restituer le dépôt de garantie (${totalToRecover.toFixed(0)} €) - Application de la vétusté et pénalité légale\nLRAR - Article 22 de la Loi n° 89-462 du 6 juillet 1989\n\nMadame, Monsieur,\n\nJe conteste formellement la retenue de ${abusiveTotal} € opérée sur mon dépôt de garantie de ${depositPaid} € après ${yearsInFlat} an(s) d’occupation.\n\n1. Sur la vétusté et les retenues infondées :\n${selectedClaims.map((c) => `- ${c.label} (${c.amount} €) : ${c.lawExplanation}`).join("\n")}\nDe surcroît, après ${yearsInFlat} années d’occupation, un abattement de vétusté de ${vetusteDiscount} % s’applique de plein droit.\n\n2. Sur la majoration légale de retard :\nConformément à l’article 22 alinéa 7 de la loi du 6 juillet 1989, tout retard de restitution entraîne une majoration de 10 % du loyer hors charges (${monthlyRent} €) par mois de retard commencé, soit +${latePenalty.toFixed(0)} € pour ${monthsLate} mois.\n\nJe vous mets donc en demeure de me virer la somme totale de ${totalToRecover.toFixed(0)} € sous 8 jours, avant saisine de la Commission Départementale de Conciliation et du Juge des contentieux de la protection.\n\nFait le ${todayStr}`;
 
   const handleCopy = () => {
     navigator.clipboard.writeText(letterText);

@@ -38,7 +38,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-              Née dans l&apos;Ouest Lyonnais d&apos;une expérience directe sur le terrain immobilier et commercial, <strong>ClairContrat</strong> analyse vos contrats, baux, états des lieux et devis d&apos;artisans en 5 secondes pour neutraliser les clauses abusives et les surfacturations.
+              Née dans l&apos;Ouest Lyonnais d&apos;une expérience directe sur le terrain immobilier et commercial, <strong>VIGIA</strong> analyse vos contrats, baux, états des lieux et devis d&apos;artisans en 5 secondes pour neutraliser les clauses abusives et les surfacturations.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -79,7 +79,7 @@ export default function HomePage() {
             <div className="relative rounded-[2.2rem] overflow-hidden border border-white/15 shadow-2xl">
               <img
                 src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=85"
-                alt="Analyse juridique et immobilière ClairContrat"
+                alt="Analyse juridique et immobilière VIGIA"
                 className="w-full h-[440px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
@@ -127,7 +127,7 @@ export default function HomePage() {
 
           <div className="md:col-span-7 space-y-4">
             <span className="px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 text-xs font-black uppercase">
-              Pourquoi j&apos;ai créé ClairContrat
+              Pourquoi j&apos;ai créé VIGIA
             </span>
             <h2 className="text-2xl sm:text-3xl font-black leading-snug">
               « Sur le terrain immobilier dans l&apos;Ouest Lyonnais, j&apos;ai vu trop de locataires, d&apos;acheteurs et de particuliers perdre des centaines d&apos;euros faute de connaître leurs droits. »
@@ -136,7 +136,7 @@ export default function HomePage() {
               Je m&apos;appelle <strong>Max Esterle</strong>. En travaillant au quotidien au cœur des transactions immobilières, de la location, de la gestion locative et des pré-états des lieux dans la région lyonnaise (Tassin-la-Demi-Lune, Marcy-l&apos;Étoile et l&apos;Ouest Lyonnais), j&apos;ai constaté une asymétrie flagrante : face à un contrat complexe, un état des lieux de sortie sévère ou un devis d&apos;artisan gonflé, le particulier est souvent démuni.
             </p>
             <p className="text-sm text-slate-300 leading-relaxed">
-              J&apos;ai conçu <strong>ClairContrat</strong> pour mettre dans la poche de chacun un bouclier immédiat : une plateforme capable de décoder n&apos;importe quel document en 5 secondes, de vérifier les prix réels du marché français et de rédiger la riposte juridique exacte.
+              J&apos;ai conçu <strong>VIGIA</strong> pour mettre dans la poche de chacun un bouclier immédiat : une plateforme capable de décoder n&apos;importe quel document en 5 secondes, de vérifier les prix réels du marché français et de rédiger la riposte juridique exacte.
             </p>
             <div className="pt-2 flex flex-wrap gap-3">
               <Link
@@ -218,7 +218,7 @@ export default function HomePage() {
           <Link href="/claircash" className="group rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-amber-500 transition flex flex-col">
             <img
               src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=800&q=80"
-              alt="Chasseur de primes ClairCash"
+              alt="Chasseur de primes Vig'Cash"
               className="h-48 w-full object-cover group-hover:scale-105 transition duration-500"
             />
             <div className="p-6 space-y-2 flex-1 flex flex-col justify-between">
@@ -226,7 +226,7 @@ export default function HomePage() {
                 <span className="text-[10px] font-black uppercase px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300">
                   3. Pouvoir d&apos;Achat
                 </span>
-                <h3 className="text-lg font-black mt-2">ClairCash & Stop-Abonnements</h3>
+                <h3 className="text-lg font-black mt-2">Vig'Cash & Stop-Abonnements</h3>
                 <p className="text-xs text-slate-400 mt-1 leading-relaxed">
                   Croisez votre âge et votre code postal pour débloquer jusqu&apos;à 2 480 €/an d&apos;aides (Mobili-Jeune, permis, CAF) et résiliez vos abonnements Loi Chatel.
                 </p>

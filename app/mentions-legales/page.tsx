@@ -21,7 +21,7 @@ export default function MentionsLegalesPage() {
               <UserCheck className="w-4 h-4" /> Éditeur & Fondateur de la plateforme
             </h2>
             <p className="text-xs text-slate-200 leading-relaxed">
-              La plateforme web et application <strong>ClairContrat</strong> est éditée et développée par <strong>Max Esterle</strong> (Fondateur et Directeur de la publication), Région Auvergne-Rhône-Alpes — Grand Lyon / Ouest Lyonnais, France.
+              La plateforme web et application <strong>VIGIA</strong> est éditée et développée par <strong>Max Esterle</strong> (Fondateur et Directeur de la publication), Région Auvergne-Rhône-Alpes — Grand Lyon / Ouest Lyonnais, France.
             </p>
           </section>
 
@@ -30,7 +30,7 @@ export default function MentionsLegalesPage() {
               <ShieldAlert className="w-4 h-4 text-amber-600" /> 1. Avertissement important : Absence de consultation juridique (Loi du 31 décembre 1971)
             </h2>
             <p className="text-xs text-amber-900/90 leading-relaxed">
-              L&apos;application <strong>ClairContrat</strong> est un outil technologique d&apos;analyse documentaire automatisée par intelligence artificielle et de vulgarisation d&apos;informations juridiques publiques. Conformément aux articles 54 et suivants de la loi n° 71-1130 du 31 décembre 1971, <strong>ClairContrat n&apos;est pas un cabinet d&apos;avocats</strong>, ne délivre aucune consultation juridique personnalisée et ne rédige pas d&apos;actes sous seing privé pour autrui. Les scores, alertes et modèles de courriers générés le sont à titre strictement informatif et indicatif. Pour tout litige complexe ou procédure judiciaire, l&apos;utilisateur est invité à consulter un avocat inscrit au Barreau.
+              L&apos;application <strong>VIGIA</strong> est un outil technologique d&apos;analyse documentaire automatisée par intelligence artificielle et de vulgarisation d&apos;informations juridiques publiques. Conformément aux articles 54 et suivants de la loi n° 71-1130 du 31 décembre 1971, <strong>VIGIA n&apos;est pas un cabinet d&apos;avocats</strong>, ne délivre aucune consultation juridique personnalisée et ne rédige pas d&apos;actes sous seing privé pour autrui. Les scores, alertes et modèles de courriers générés le sont à titre strictement informatif et indicatif. Pour tout litige complexe ou procédure judiciaire, l&apos;utilisateur est invité à consulter un avocat inscrit au Barreau.
             </p>
           </section>
 

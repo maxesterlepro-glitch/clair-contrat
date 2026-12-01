@@ -31,7 +31,7 @@ export default function LitigesPage() {
 
   const formalNotice = `${userHeader}Destinataire : ${opponentName || '[Nom de la société / du destinataire]'}\nObjet : MISE EN DEMEURE AVANT SAISINE JUDICIAIRE (${targetType})\nLRAR — Articles 1217, 1231-1 et 1344 du Code civil\n\nMadame, Monsieur,\n\nJe vous adresse la présente mise en demeure concernant le litige suivant :\n${facts || '[Décrivez les faits à gauche pour compléter automatiquement ce paragraphe]'}\n\nEn vertu des articles 1103 et 1217 du Code civil, les contrats légalement formés tiennent lieu de loi à ceux qui les ont faits, et toute inexécution ou mauvaise exécution engage la responsabilité contractuelle de son auteur.\n\nPar conséquent, je vous mets formellement en demeure de régulariser la situation${
     amountClaimed ? ` et de procéder au règlement / remboursement de la somme de ${amountClaimed} €` : ''
-  } dans un délai strict de 8 jours francs à compter de la réception de la présente.\n\nÀ défaut d'exécution dans ce délai, je saisirai sans nouvel avis le conciliateur de justice ainsi que la juridiction compétente aux fins d'obtenir l'exécution forcée ainsi que des dommages et intérêts.\n\nFait le ${"13/11/2026"}`;
+  } dans un délai strict de 8 jours francs à compter de la réception de la présente.\n\nÀ défaut d’exécution dans ce délai, je saisirai sans nouvel avis le conciliateur de justice ainsi que la juridiction compétente aux fins d’obtenir l’exécution forcée ainsi que des dommages et intérêts.\n\nFait le ${"13/11/2026"}`;
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900 pb-28">
@@ -100,7 +100,7 @@ export default function LitigesPage() {
               </label>
               <textarea
                 rows={4}
-                placeholder="Ex : Malgré le versement d'un acompte le 12/09 et plusieurs relances, l'intervention prévue n'a pas été finalisée..."
+                placeholder="Ex : Malgré le versement d’un acompte le 12/09 et plusieurs relances, l’intervention prévue n’a pas été finalisée..."
                 value={facts}
                 onChange={(e) => setFacts(e.target.value)}
                 className="w-full p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm"

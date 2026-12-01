@@ -77,7 +77,7 @@ export default function AdminPage() {
         </div>
         <h1 className="text-2xl font-black">Accès Restreint & Sécurisé</h1>
         <p className="text-sm text-slate-400 max-w-md">
-          Cette zone d&apos;administration globale de ClairContrat est strictement réservée au créateur de la plateforme (<strong className="text-amber-400">maxesterle.pro@gmail.com</strong>).
+          Cette zone d&apos;administration globale de VIGIA est strictement réservée au créateur de la plateforme (<strong className="text-amber-400">maxesterle.pro@gmail.com</strong>).
         </p>
         <button
           onClick={() => router.push('/dashboard')}
@@ -102,7 +102,7 @@ export default function AdminPage() {
               Panneau Administrateur Global — Max Esterle
             </span>
             <h1 className="text-2xl sm:text-3xl font-black flex items-center gap-2">
-              <ShieldCheck className="w-7 h-7 text-amber-400" /> Administration ClairContrat OS
+              <ShieldCheck className="w-7 h-7 text-amber-400" /> Administration VIGIA OS
             </h1>
             <p className="text-xs sm:text-sm text-slate-300">
               Gestion centralisée des utilisateurs, supervision des comptes et validation des recharges de crédits suite aux paiements PayPal (@667shop).

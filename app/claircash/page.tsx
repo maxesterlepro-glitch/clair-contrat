@@ -87,7 +87,7 @@ export default function ClairCashPage() {
       <main className="max-w-4xl mx-auto px-4 pt-8 space-y-6">
         <div className="bg-gradient-to-r from-emerald-600 to-teal-700 text-white p-6 sm:p-8 rounded-3xl shadow-xl">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-extrabold uppercase">
-            <Coins className="w-3.5 h-3.5" /> Univers ClairCash — Chasseur de Primes
+            <Coins className="w-3.5 h-3.5" /> Univers Vig'Cash — Chasseur de Primes
           </span>
           <h1 className="text-2xl sm:text-3xl font-black mt-2">
             Récupérez l&apos;argent et les aides que vous oubliez
@@ -100,7 +100,7 @@ export default function ClairCashPage() {
         <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
             <span className="text-xs font-extrabold uppercase text-slate-400">
-              Données importées de votre profil ClairContrat
+              Données importées de votre profil VIGIA
             </span>
             <div className="flex items-center gap-3 text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full">
               <span className="flex items-center gap-1">

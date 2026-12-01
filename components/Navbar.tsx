@@ -61,18 +61,17 @@ export default function Navbar() {
   const allApps = [
     { href: "/admin", label: "Administration", desc: "Contrôle global & Crédits", icon: ShieldCheck, color: "from-amber-600 to-red-700", badge: "ADMIN" },
     { href: '/', label: 'Vitrine Accueil', desc: 'Présentation & Vision', icon: Home, color: 'from-slate-700 to-slate-950' },
-    { href: '/fondateur', label: 'Max Esterle', desc: 'Fondateur & Histoire', icon: BadgeCheck, color: 'from-amber-500 to-yellow-600', badge: 'FONDATEUR' },
+    { href: '/fondateur', label: "L’Équipe", desc: 'Créateurs & Projet Bac', icon: BadgeCheck, color: 'from-amber-500 to-yellow-600', badge: 'ÉQUIPE' },
     { href: '/dashboard', label: 'Cockpit Global', desc: 'Tableau de bord', icon: LayoutDashboard, color: 'from-blue-600 to-indigo-800' },
     { href: '/scan', label: 'Scanner IA', desc: 'Contrats & Devis en 5s', icon: ScanLine, color: 'from-blue-500 to-blue-700', badge: 'IA' },
     { href: '/history', label: 'Mes Dossiers', desc: 'Archives personnelles', icon: History, color: 'from-cyan-600 to-blue-700' },
-    { href: '/factures', label: 'ClairFacture', desc: 'Audit factures énergie & box', icon: Zap, color: 'from-yellow-500 to-amber-700', badge: 'NEW' },
     { href: '/recouvrement', label: 'Anti-Harcèlement', desc: 'Bouclier recouvrement abusif', icon: ShieldAlert, color: 'from-rose-600 to-red-800', badge: 'PRO' },
     { href: '/cgv-check', label: 'Audit CGV E-shop', desc: 'Détecteur pièges e-commerce', icon: ShoppingCart, color: 'from-indigo-600 to-violet-800', badge: 'WEB' },
     { href: '/caution', label: 'Sauve-Caution', desc: 'Vétusté & +10%/mois', icon: KeyRound, color: 'from-emerald-600 to-teal-700', badge: 'IMMO' },
     { href: '/loyer', label: 'Audit Loyer & Agence', desc: 'Plafond ALUR & DPE', icon: Building, color: 'from-teal-500 to-cyan-700' },
     { href: '/comparateur', label: 'Duel de Devis', desc: 'Devis A vs Devis B', icon: GitCompare, color: 'from-violet-600 to-purple-700' },
-    { href: '/annonces', label: 'ClairCheck Annonces', desc: 'Auto & Immobilier', icon: SearchCheck, color: 'from-indigo-600 to-blue-700' },
-    { href: '/claircash', label: 'ClairCash Aides', desc: 'Chasseur de primes', icon: Coins, color: 'from-emerald-500 to-green-700', badge: '€€' },
+    { href: '/annonces', label: "Vig’Check Annonces", desc: 'Auto & Immobilier', icon: SearchCheck, color: 'from-indigo-600 to-blue-700' },
+    { href: '/claircash', label: "Vig’Cash Aides", desc: 'Chasseur de primes', icon: Coins, color: 'from-emerald-500 to-green-700', badge: '€€' },
     { href: '/abonnements', label: 'Stop-Abos', desc: 'Espace vierge Loi Chatel', icon: CalendarClock, color: 'from-fuchsia-600 to-purple-700' },
     { href: '/coffre', label: 'Coffre Garanties', desc: 'SAV 2 ans personnel', icon: Vault, color: 'from-amber-600 to-orange-600' },
     { href: '/litiges', label: 'Dossier Litiges', desc: 'Artisan, Syndic, Voisin', icon: Gavel, color: 'from-red-600 to-rose-800' },
@@ -100,10 +99,10 @@ export default function Navbar() {
             </div>
             <div className="leading-tight">
               <span className="font-black text-sm tracking-tight block">
-                Clair<span className="text-blue-400">Contrat</span>
+                VIGIA
               </span>
               <span className="text-[9px] font-bold uppercase tracking-widest text-amber-400 block">
-                Par Max Esterle
+                Par L’Équipe
               </span>
             </div>
             <span className="text-white/20">|</span>
@@ -130,7 +129,7 @@ export default function Navbar() {
             className="group flex items-center gap-3 px-6 py-3 rounded-full bg-slate-950/95 hover:bg-blue-600 text-white backdrop-blur-2xl border border-white/20 shadow-2xl hover:scale-105 transition-all"
           >
             <Sparkles className="w-4 h-4 text-amber-400 group-hover:rotate-12 transition" />
-            <span className="text-xs font-black tracking-wide">Barre des Tâches Barre des Tâches</span>
+            <span className="text-xs font-black tracking-wide">Barre des Tâches</span>
             <ChevronUp className="w-4 h-4 text-slate-400 group-hover:-translate-y-0.5 transition" />
           </button>
         </div>
@@ -149,7 +148,7 @@ export default function Navbar() {
                   </div>
                   <div>
                     <div className="text-base font-black tracking-tight">
-                      Barre des Tâches Horizontale — ClairContrat OS
+                      Barre des Tâches Horizontale — VIGIA OS
                     </div>
                     <div className="text-xs text-slate-400">
                       Faites défiler horizontalement et cliquez sur une application
@@ -163,7 +162,7 @@ export default function Navbar() {
                     onClick={() => setIsOpen(false)}
                     className="px-3.5 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/30 text-amber-300 text-xs font-black flex items-center gap-1.5 transition"
                   >
-                    <BadgeCheck className="w-4 h-4" /> Max Esterle
+                    <BadgeCheck className="w-4 h-4" /> L’Équipe
                   </Link>
                   <Link
                     href="/profil"

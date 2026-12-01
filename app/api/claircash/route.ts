@@ -12,10 +12,10 @@ export async function POST(req: NextRequest) {
         id: '1',
         title: 'Aide Mobili-Jeune (Spécial Alternant / Apprenti)',
         organism: 'Action Logement',
-        amount: 'Jusqu’à 1 100 € / an (100 € / mois)',
+        amount: "Jusqu’à 1 100 € / an (100 € / mois)",
         probability: 'ÉLEVÉE',
         whyEligible: `Vous avez ${age} ans (moins de 30 ans) et êtes en contrat d’alternance/apprentissage avec un loyer ou une charge de logement.`,
-        howToClaim: 'Créez votre dossier sur mobilijeune.actionlogement.fr avec votre contrat d’alternance et votre bail ou quittance.',
+        howToClaim: "Créez votre dossier sur mobilijeune.actionlogement.fr avec votre contrat d’alternance et votre bail ou quittance.",
       },
       {
         id: '2',
@@ -24,31 +24,31 @@ export async function POST(req: NextRequest) {
         amount: '500 € versés directement',
         probability: 'ÉLEVÉE',
         whyEligible: 'Aide forfaitaire accordée aux apprentis et alternants majeurs pour financer ou rembourser le permis de conduire.',
-        howToClaim: 'Transmettez la facture de l’auto-école et votre pièce d’identité au secrétariat de votre CFA / école.',
+        howToClaim: "Transmettez la facture de l’auto-école et votre pièce d’identité au secrétariat de votre CFA / école.",
       },
       {
         id: '3',
-        title: 'Prime d’Activité & Complément Jeune Actif',
-        organism: 'CAF (Caisse d’Allocations Familiales)',
+        title: "Prime d’Activité & Complément Jeune Actif",
+        organism: "CAF (Caisse d’Allocations Familiales)",
         amount: 'Environ 160 € à 240 € / mois',
         probability: 'ÉLEVÉE',
-        whyEligible: 'Complément de revenus versé dès que vos revenus mensuels dépassent 78 % du SMIC net (sans frais d’imposition).',
+        whyEligible: "Complément de revenus versé dès que vos revenus mensuels dépassent 78 % du SMIC net (sans frais d’imposition).",
         howToClaim: 'Faites la simulation et la demande en 5 minutes sur caf.fr (effet rétroactif sur le mois en cours).',
       },
       {
         id: '4',
         title: `Aides Régionales & Mobilité (${postalCode} - ${city})`,
         organism: 'Région & Employeur (Prise en charge 50 % + Forfait Mobilité)',
-        amount: 'Jusqu’à 680 € / an',
+        amount: "Jusqu’à 680 € / an",
         probability: 'ÉLEVÉE',
         whyEligible: `Remboursement obligatoire par l’employeur de 50 % des abonnements de transport (${city}) ou prime transport carburant exonérée.`,
-        howToClaim: 'Présentez votre justificatif d’abonnement ou demandez l’activation du Forfait Mobilités Durables au service RH.',
+        howToClaim: "Présentez votre justificatif d’abonnement ou demandez l’activation du Forfait Mobilités Durables au service RH.",
       },
     ],
   };
 
   try {
-    const prompt = `Tu es ClairCash, expert en aides financières en France.
+    const prompt = `Tu es Vig'Cash, expert en aides financières en France.
 Profil : ${age} ans, ${postalCode} ${city}, Statut: ${status}, Logement: ${housing}, Transport: ${transport}.
 Réponds UNIQUEMENT en JSON valide (sans markdown) avec 4 aides concrètes :
 {

@@ -1,119 +1,173 @@
+'use client';
+
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import {
-  BadgeCheck,
-  MapPin,
-  Building2,
-  Scale,
   ShieldCheck,
-  KeyRound,
-  ScanLine,
-  ArrowRight,
-  Award,
+  Code2,
+  Palette,
+  Lightbulb,
+  GraduationCap,
   Sparkles,
+  ArrowRight,
+  Users,
+  ExternalLink,
 } from 'lucide-react';
 
-export default function FondateurPage() {
+export default function EquipePage() {
+  const team = [
+    {
+      name: 'Max Esterle',
+      role: 'Fondateur • Développeur Web & Architecture IA',
+      desc: "Conception technique complète de VIGIA, intégration de l’intelligence artificielle d’analyse juridique, sécurité et déploiement de la plateforme.",
+      icon: Code2,
+      color: 'from-blue-600 to-indigo-700',
+      badge: 'FONDATEUR • TECH & IA',
+      status: 'Fondateur VIGIA',
+    },
+    {
+      name: 'Léna Ambre Canetti',
+      role: 'Co-fondatrice • Directrice Design & Expérience Utilisateur',
+      desc: "Création de l’identité visuelle, de l’interface moderne et ergonomique de VIGIA OS pour rendre le droit accessible et clair en un coup d’œil.",
+      icon: Palette,
+      color: 'from-fuchsia-600 to-purple-700',
+      badge: 'CO-FONDATRICE • DESIGN',
+      status: 'Co-fondatrice VIGIA',
+    },
+    {
+      name: 'Vilsar Repaj',
+      role: 'Co-fondateur • Stratégie, Vision & Idéation Produit',
+      desc: "À l’origine des concepts clés et des nouveaux outils pratiques du quotidien pour débusquer les pièges des contrats, factures et abonnements.",
+      icon: Lightbulb,
+      color: 'from-amber-500 to-orange-600',
+      badge: 'CO-FONDATEUR • VISION',
+      status: 'Co-fondateur VIGIA',
+    },
+  ];
+
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900 pb-28">
       <Navbar />
 
-      <main className="max-w-5xl mx-auto px-4 pt-8 space-y-10">
-        {/* CARTE HERO FONDATEUR */}
-        <div className="relative rounded-[2.5rem] overflow-hidden bg-slate-950 text-white shadow-2xl border border-slate-800">
-          <div className="grid md:grid-cols-12 items-center">
-            <div className="md:col-span-5 h-full">
-              <img
-                src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=85"
-                alt="Architecture Lyon et Ouest Lyonnais"
-                className="w-full h-80 md:h-full object-cover"
-              />
+      <main className="max-w-6xl mx-auto px-4 pt-8 space-y-10">
+        {/* HERO ÉQUIPE */}
+        <div className="relative overflow-hidden rounded-[2.5rem] bg-slate-950 text-white p-8 sm:p-12 shadow-2xl border border-slate-800">
+          <div className="max-w-3xl space-y-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 border border-blue-500/30 text-blue-300 text-xs font-black uppercase tracking-wider">
+              <Users className="w-4 h-4" /> L&apos;Équipe Créatrice • VIGIA
             </div>
-            <div className="md:col-span-7 p-8 sm:p-10 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs font-black">
-                <BadgeCheck className="w-4 h-4" /> Fondateur de ClairContrat
-              </div>
-              <h1 className="text-3xl sm:text-4xl font-black tracking-tight">
-                Max Esterle
-              </h1>
-              <p className="text-xs font-bold uppercase tracking-wider text-blue-400 flex items-center gap-1.5">
-                <MapPin className="w-4 h-4" /> Lyon & Ouest Lyonnais (Tassin-la-Demi-Lune • Marcy-l&apos;Étoile)
-              </p>
-              <p className="text-sm text-slate-300 leading-relaxed">
-                Passionné par l&apos;immobilier, le commerce et l&apos;innovation digitale, j&apos;ai fondé <strong>ClairContrat</strong> avec une conviction simple : le droit et la transparence des prix ne doivent plus être réservés à ceux qui ont les moyens de payer un expert.
-              </p>
-              <div className="pt-2 flex flex-wrap gap-3">
-                <Link
-                  href="/scan"
-                  className="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-black text-xs inline-flex items-center gap-2 transition"
-                >
-                  <ScanLine className="w-4 h-4" /> Tester le Scanner IA
-                </Link>
-                <Link
-                  href="/dashboard"
-                  className="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs inline-flex items-center gap-2 transition"
-                >
-                  Accéder au Cockpit
-                </Link>
-              </div>
-            </div>
+            <h1 className="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+              Trois visionnaires, une mission :{' '}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
+                protéger chacun face aux contrats pièges.
+              </span>
+            </h1>
+            <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
+              VIGIA est né d&apos;une ambition commune entre{' '}
+              <strong className="text-white">Max Esterle</strong> (Fondateur),{' '}
+              <strong className="text-white">Léna Ambre Canetti</strong> (Co-fondatrice) et{' '}
+              <strong className="text-white">Vilsar Repaj</strong> (Co-fondateur) : transformer un projet de Baccalauréat en une véritable arme juridique et financière accessible à tous.
+            </p>
           </div>
         </div>
 
-        {/* LES 3 PILIERS DE L'HISTOIRE */}
+        {/* LES 3 CRÉATEURS */}
         <div className="grid md:grid-cols-3 gap-6">
-          <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-3">
-            <div className="w-11 h-11 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center">
-              <Building2 className="w-6 h-6" />
-            </div>
-            <h2 className="text-lg font-black">1. L&apos;expérience du terrain immobilier</h2>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              En évoluant directement dans les métiers de la vente, de la location et de la gestion locative dans l&apos;Ouest Lyonnais, j&apos;ai accompagné de nombreux locataires et propriétaires sur des sujets sensibles : baux d&apos;habitation, avis de valeur et surtout la mise en place de <strong>pré-états des lieux de sortie</strong> pour permettre aux locataires de récupérer 100 % de leur dépôt de garantie.
-            </p>
-          </div>
+          {team.map((member) => {
+            const Icon = member.icon;
+            return (
+              <div
+                key={member.name}
+                className="bg-white rounded-3xl border border-slate-200 p-7 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between space-y-6"
+              >
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <div
+                      className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${member.color} text-white flex items-center justify-center shadow-lg shrink-0`}
+                    >
+                      <Icon className="w-6 h-6" />
+                    </div>
+                    <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-[10px] font-black uppercase">
+                      {member.badge}
+                    </span>
+                  </div>
 
-          <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-3">
-            <div className="w-11 h-11 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center">
-              <Scale className="w-6 h-6" />
-            </div>
-            <h2 className="text-lg font-black">2. Le déclic face aux abus du quotidien</h2>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              Qu&apos;il s&apos;agisse d&apos;une retenue abusive sur caution pour une peinture jaunie par le temps, d&apos;un devis de garage gonflé de 40 % ou d&apos;un abonnement reconduit tacitement sans préavis (Loi Chatel), les particuliers signent ou paient trop souvent par crainte ou méconnaissance des textes légaux.
-            </p>
-          </div>
+                  <div>
+                    <h2 className="text-xl font-black text-slate-900">{member.name}</h2>
+                    <p className="text-xs font-bold text-blue-600 mt-0.5">{member.role}</p>
+                  </div>
 
-          <div className="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-3">
-            <div className="w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
-              <Sparkles className="w-6 h-6" />
-            </div>
-            <h2 className="text-lg font-black">3. La réponse technologique ClairContrat</h2>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              Avec ClairContrat, j&apos;ai voulu réunir en une seule interface ultra-rapide un scanner de contrats, un comparateur de devis, un arbitre de caution immobilière, un inspecteur d&apos;annonces auto/immo et un générateur automatique de courriers recommandés (LRAR) pré-remplis.
-            </p>
-          </div>
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {member.desc}
+                  </p>
+                </div>
+
+                <div className="pt-4 border-t border-slate-100 flex items-center gap-2 text-[11px] font-extrabold text-slate-400">
+                  <ShieldCheck className="w-4 h-4 text-emerald-500" /> {member.status}
+                </div>
+              </div>
+            );
+          })}
         </div>
 
-        {/* BANNIÈRE CITATION & ENGAGEMENT */}
-        <div className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="space-y-2 max-w-2xl">
-            <div className="text-xs font-black uppercase text-blue-600 flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4" /> L&apos;engagement ClairContrat par Max Esterle
+        {/* NOTRE HISTOIRE & RÉSEAUX SOCIAUX */}
+        <div className="grid lg:grid-cols-12 gap-6">
+          <div className="lg:col-span-7 bg-white rounded-3xl border border-slate-200 p-8 shadow-sm space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-black uppercase">
+              <GraduationCap className="w-4 h-4" /> La Genèse du Projet
             </div>
-            <h3 className="text-xl font-black">
-              Une plateforme claire, directe et tournée vers l&apos;action concrète.
+            <h3 className="text-2xl font-black tracking-tight">
+              D&apos;un projet de Bac à une plateforme SaaS complète
             </h3>
-            <p className="text-xs text-slate-500 leading-relaxed">
-              Pas de jargon théorique interminable : chaque outil de la plateforme est conçu pour vous donner un score immédiat, le texte de loi précis et le courrier prêt à envoyer en moins de 5 secondes.
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Tout a commencé en cours, autour d&apos;un projet de Baccalauréat. Le constat était simple : chaque jour, des étudiants, des locataires et des particuliers signent des baux, des devis ou des abonnements remplis de clauses abusives sans jamais avoir les moyens de payer un avocat.
+            </p>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              En réunissant nos trois forces — la technique et l&apos;IA de <strong>Max</strong> (Fondateur), le design de <strong>Léna</strong> (Co-fondatrice) et les idées percutantes de <strong>Vilsar</strong> (Co-fondateur) — nous avons bâti <strong>VIGIA</strong> pour offrir à chacun un bouclier instantané, simple et redoutablement efficace.
             </p>
           </div>
-          <Link
-            href="/caution"
-            className="px-6 py-4 rounded-2xl bg-slate-950 hover:bg-blue-600 text-white font-black text-xs inline-flex items-center gap-2 shrink-0 transition"
-          >
-            <KeyRound className="w-4 h-4 text-emerald-400" />
-            <span>Découvrir le module Sauve-Caution</span>
-            <ArrowRight className="w-4 h-4" />
-          </Link>
+
+          <div className="lg:col-span-5 bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white rounded-3xl p-8 shadow-xl flex flex-col justify-between space-y-6">
+            <div className="space-y-3">
+              <span className="px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-black uppercase inline-flex items-center gap-1.5">
+                <Sparkles className="w-3.5 h-3.5" /> Rejoignez la communauté
+              </span>
+              <h3 className="text-2xl font-black">Suivez l&apos;aventure @VIGIA_mlv</h3>
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                Astuces anti-arnaques, coulisses du développement et décryptages de contrats pièges en vidéo sur nos réseaux officiels.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              <a
+                href="https://www.instagram.com/VIGIA_mlv"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white font-black text-xs flex items-center justify-between transition shadow-lg"
+              >
+                <span>Instagram • @VIGIA_mlv</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
+
+              <a
+                href="https://www.tiktok.com/@VIGIA_mlv"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3.5 px-5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-black text-xs flex items-center justify-between transition"
+              >
+                <span>TikTok • @VIGIA_mlv</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
+
+              <Link
+                href="/scan"
+                className="w-full py-3.5 px-5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-black text-xs flex items-center justify-center gap-2 transition mt-2"
+              >
+                <span>Tester le Scanner IA</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
         </div>
       </main>
     </div>

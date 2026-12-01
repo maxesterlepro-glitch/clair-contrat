@@ -1,11 +1,13 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect } from "react";
 import { createBrowserClient } from '@supabase/ssr';
 import Navbar from '@/components/Navbar';
 import { Building, Check, Copy, AlertOctagon, CheckCircle2, Calculator } from 'lucide-react';
 
 export default function LoyerPage() {
+  const [todayStr, setTodayStr] = useState("");
+  useEffect(() => { setTodayStr(todayStr); }, []);
   const [surface, setSurface] = useState<string>('');
   const [zone, setZone] = useState<'tr_tendue' | 'tendue' | 'reste'>('tendue');
   const [agencyFeesPaid, setAgencyFeesPaid] = useState<string>('');
@@ -39,13 +41,13 @@ export default function LoyerPage() {
   const legalMaxFees = surfNum * ratePerSqm;
   const overchargedFees = Math.max(0, feesNum - legalMaxFees);
 
-  const letterText = `${userHeader}Objet : Demande de remboursement du trop-perçu d'honoraires de location (Plafond Loi ALUR)${
-    dpe === 'F_G' ? ' et contestation de révision de loyer (Passoire énergétique DPE F/G)' : ''
-  }\nRéférence légale : Article 5 de la Loi n° 89-462 du 6 juillet 1989 & Décret n° 2014-890\n\nMadame, Monsieur,\n\nLors de la signature du bail pour mon logement d'une surface habitable de ${surfNum} m², vous m'avez facturé la somme de ${feesNum.toFixed(2)} € TTC au titre des honoraires de location et d'état des lieux.\n\nOr, conformément au décret n° 2014-890 pris en application de la loi ALUR, le plafond légal maximal applicable à ma zone géographique (${ratePerSqm} € TTC / m² état des lieux inclus) s'élève à ${legalMaxFees.toFixed(2)} € TTC.\n\nJe constate donc un dépassement illégal de ${overchargedFees.toFixed(2)} € TTC dont je vous demande le remboursement intégral sous 8 jours.${
-    dpe === 'F_G'
-      ? `\n\nPar ailleurs, le logement étant classé ${dpe.replace('_', ' ou ')} au DPE, je vous rappelle qu'en application de l'article 17-1 III de la loi du 6 juillet 1989 (Loi Climat et Résilience), toute révision ou augmentation annuelle du loyer (IRL) est formellement interdite.`
-      : ''
-  }\n\nFait le ${"13/11/2026"}`;
+  const letterText = `${userHeader}Objet : Demande de remboursement du trop-perçu d’honoraires de location (Plafond Loi ALUR)${
+    dpe === "F_G" ? " et contestation de révision de loyer (Passoire énergétique DPE F/G)" : ""
+  }\n\nRéférence légale : Article 5 de la loi n° 89-462 du 6 juillet 1989 & Décret n° 2014-890\n\nMadame, Monsieur,\n\nLors de la signature du bail pour mon logement d’une surface habitable de ${surfNum} m², vous m’avez facturé la somme de ${feesNum.toFixed(2)} € TTC au titre des honoraires de location et d’état des lieux.\n\nOr, conformément au décret n° 2014-890 pris en application de la loi ALUR, le plafond légal maximal applicable à ma zone géographique (${ratePerSqm} € TTC / m² état des lieux inclus) s’élève à ${legalMaxFees.toFixed(2)} € TTC.\n\nJe constate donc un dépassement illégal de ${overchargedFees.toFixed(2)} € TTC dont je vous demande le remboursement intégral sous 8 jours.${
+    dpe === "F_G"
+      ? `\n\nPar ailleurs, le logement étant classé ${dpe.replace("_", " ou ")} au DPE, je vous rappelle qu’en application de l’article 17-1 III de la loi du 6 juillet 1989 (Loi Climat et Résilience), toute révision ou augmentation annuelle du loyer (IRL) est formellement interdite.`
+      : ""
+  }\n\nFait le ${todayStr}`;
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900 pb-28">

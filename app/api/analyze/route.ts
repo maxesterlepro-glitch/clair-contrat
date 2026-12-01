@@ -63,7 +63,7 @@ export async function POST(req: NextRequest) {
       parts.push({ text: `Contenu ou lien soumis :\n${linkOrText}` });
     }
 
-    const prompt = `Tu es ClairContrat, l'IA experte en droit français de la consommation, de l'immobilier, de l'assurance et en chiffrage de devis (garages, BTP, plomberie, énergie, freelance).
+    const prompt = `Tu es VIGIA, l"IA experte en droit français de la consommation, de l’immobilier, de l"assurance et en chiffrage de devis (garages, BTP, plomberie, énergie, freelance).
 Analyse ce document et réponds UNIQUEMENT avec un objet JSON valide respectant exactement cette structure (sans balises markdown) :
 {
   "documentTitle": "Titre précis du document",
@@ -184,7 +184,7 @@ Analyse ce document et réponds UNIQUEMENT avec un objet JSON valide respectant 
   } catch (error: unknown) {
     console.error('Erreur API analyze:', error);
     return NextResponse.json(
-      { error: error instanceof Error ? error.message : 'Erreur lors de l’analyse' },
+      { error: error instanceof Error ? error.message : "Erreur lors de l’analyse" },
       { status: 500 }
     );
   }

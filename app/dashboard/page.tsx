@@ -82,7 +82,7 @@ export default function DashboardPage() {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-950 text-white font-bold">
-        Chargement de votre cockpit ClairContrat...
+        Chargement de votre cockpit VIGIA...
       </div>
     );
   }
@@ -117,7 +117,7 @@ export default function DashboardPage() {
                   href="/claircash"
                   className="px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-bold text-sm inline-flex items-center gap-2 transition"
                 >
-                  <Coins className="w-4 h-4 text-emerald-400" /> Chasseur de Primes ClairCash
+                  <Coins className="w-4 h-4 text-emerald-400" /> Chasseur de Primes Vig'Cash
                 </Link>
               </div>
             </div>
@@ -150,7 +150,7 @@ export default function DashboardPage() {
         <div>
           <div className="flex items-center justify-between mb-4">
             <h2 className="text-sm font-black uppercase tracking-wider text-slate-400">
-              Vos outils ClairContrat
+              Vos outils VIGIA
             </h2>
           </div>
 
@@ -185,7 +185,7 @@ export default function DashboardPage() {
                   <Coins className="w-6 h-6" />
                 </div>
                 <div className="flex items-center justify-between">
-                  <h3 className="text-lg font-black">ClairCash — Chasseur d&apos;Aides</h3>
+                  <h3 className="text-lg font-black">Vig'Cash — Chasseur d&apos;Aides</h3>
                   <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-black">
                     POPULAIRE
                   </span>

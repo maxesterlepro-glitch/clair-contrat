@@ -11,7 +11,7 @@ export default function FacturesPage() {
   const [issueDesc, setIssueDesc] = useState('');
   const [copied, setCopied] = useState(false);
 
-  const letterText = `Objet : Contestation de facture et demande de régularisation / vérification de compteur\nRéférence légale : Article L224-1 et suivants du Code de la consommation\n\nMadame, Monsieur (${provider || 'Service Client'}),\n\nJe vous adresse la présente réclamation suite au montant anormalement élevé de ma facture de ${utilityType} d'un montant de ${billAmount || '[Montant]'} €.\n\nProblème constaté :\n${issueDesc || '[Description du problème]'}\n\nConformément aux dispositions du Code de la consommation protégeant l'abonné contre les anomalies de facturation et les hausses injustifiées, je vous demande de bien vouloir procéder à une vérification approfondie de ma consommation et de suspendre tout prélèvement contesté dans l'attente d'un diagnostic.\n\nFait le 13/11/2026`;
+  const letterText = `Objet : Contestation de facture et demande de régularisation / vérification de compteur\nRéférence légale : Article L224-1 et suivants du Code de la consommation\n\nMadame, Monsieur (${provider || "’Service Client"}),\n\nJe vous adresse la présente réclamation suite au montant anormalement élevé de ma facture de ${utilityType} d’un montant de ${billAmount || "[Montant]"} €.\n\nProblème constaté :\n${issueDesc || "’[Description du problème]"}\n\nConformément aux dispositions du Code de la consommation protégeant l’abonné contre les anomalies de facturation et les hausses injustifiées, je vous demande de bien vouloir procéder à une vérification approfondie de ma consommation et de suspendre tout prélèvement contesté dans l’attente d"un diagnostic.\n\nFait le 13/11/2026`;
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900 pb-28">
@@ -19,7 +19,7 @@ export default function FacturesPage() {
       <main className="max-w-6xl mx-auto px-4 pt-6 space-y-6">
         <div className="bg-slate-950 text-white p-8 rounded-[2.2rem] shadow-xl border border-slate-800">
           <span className="px-3 py-1 rounded-full bg-yellow-500/20 text-yellow-300 text-xs font-black uppercase">
-            ClairFacture — Audit Énergie & Box
+            Vig'Facture — Audit Énergie & Box
           </span>
           <h1 className="text-2xl sm:text-3xl font-black mt-2 flex items-center gap-2.5">
             <Zap className="w-7 h-7 text-yellow-400" /> Scanner & Contestataire de Factures

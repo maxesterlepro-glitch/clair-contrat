@@ -80,12 +80,12 @@ export default function LoginPage() {
             <ShieldCheck className="w-7 h-7" />
           </Link>
           <h1 className="text-2xl font-extrabold tracking-tight">
-            {isSignUp ? 'Créer mon dossier juridique ClairContrat' : 'Connexion à ClairContrat'}
+            {isSignUp ? 'Créer mon dossier juridique VIGIA' : 'Connexion à VIGIA'}
           </h1>
           <p className="text-xs text-slate-500 mt-1">
             {isSignUp
               ? 'Vos coordonnées permettent de pré-remplir automatiquement vos courriers recommandés.'
-              : 'Retrouvez l’historique de vos analyses et vos modèles de lettres.'}
+              : "Retrouvez l’historique de vos analyses et vos modèles de lettres."}
           </p>
         </div>
 
@@ -218,7 +218,7 @@ export default function LoginPage() {
                   className="mt-1 rounded border-slate-300 text-blue-600 focus:ring-blue-600"
                 />
                 <span className="text-xs text-slate-600 leading-relaxed">
-                  J&apos;accepte les <Link href="/mentions-legales" className="text-blue-600 underline font-semibold">Mentions Légales & CGU</Link> et je comprends que ClairContrat est une IA d&apos;information et non un cabinet d&apos;avocats.
+                  J&apos;accepte les <Link href="/mentions-legales" className="text-blue-600 underline font-semibold">Mentions Légales & CGU</Link> et je comprends que VIGIA est une IA d&apos;information et non un cabinet d&apos;avocats.
                 </span>
               </label>
             )}
@@ -244,7 +244,7 @@ export default function LoginPage() {
               onClick={() => { setIsSignUp(!isSignUp); setMessage(null); }}
               className="text-xs font-bold text-slate-600 hover:text-blue-600"
             >
-              {isSignUp ? 'Déjà inscrit ? Se connecter' : 'Nouveau sur ClairContrat ? Créer mon compte complet'}
+              {isSignUp ? 'Déjà inscrit ? Se connecter' : 'Nouveau sur VIGIA ? Créer mon compte complet'}
             </button>
           </div>
         </div>

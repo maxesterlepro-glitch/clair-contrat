@@ -34,7 +34,7 @@ export default function AbonnementsPage() {
       const uid = session?.user?.id || 'guest';
       setUserId(uid);
 
-      const saved = localStorage.getItem(`claircontrat_subs_${uid}`);
+      const saved = localStorage.getItem(`vigia_subs_${uid}`);
       if (saved) {
         const parsed: SubItem[] = JSON.parse(saved);
         setSubs(parsed);
@@ -55,7 +55,7 @@ export default function AbonnementsPage() {
 
   const saveSubs = (nextList: SubItem[]) => {
     setSubs(nextList);
-    localStorage.setItem(`claircontrat_subs_${userId}`, JSON.stringify(nextList));
+    localStorage.setItem(`vigia_subs_${userId}`, JSON.stringify(nextList));
   };
 
   const addSub = (e: React.FormEvent) => {
