@@ -132,33 +132,13 @@ export default function EquipePage() {
               <span className="px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-black uppercase inline-flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5" /> Rejoignez la communauté
               </span>
-              <h3 className="text-2xl font-black">Suivez l&apos;aventure @VIGIA_mlv</h3>
+              <h3 className="text-2xl font-black">Suivez l&apos;aventure @vigia.fr</h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Astuces anti-arnaques, coulisses du développement et décryptages de contrats pièges en vidéo sur nos réseaux officiels.
               </p>
             </div>
 
             <div className="space-y-3">
-              <a
-                href="https://www.instagram.com/VIGIA_mlv"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-500 hover:to-purple-500 text-white font-black text-xs flex items-center justify-between transition shadow-lg"
-              >
-                <span>Instagram • @VIGIA_mlv</span>
-                <ExternalLink className="w-4 h-4" />
-              </a>
-
-              <a
-                href="https://www.tiktok.com/@VIGIA_mlv"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-3.5 px-5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-black text-xs flex items-center justify-between transition"
-              >
-                <span>TikTok • @VIGIA_mlv</span>
-                <ExternalLink className="w-4 h-4" />
-              </a>
-
               <Link
                 href="/scan"
                 className="w-full py-3.5 px-5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white font-black text-xs flex items-center justify-center gap-2 transition mt-2"
