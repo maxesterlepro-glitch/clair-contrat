@@ -27,7 +27,7 @@ export default function HomePage() {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-300 text-xs font-extrabold">
               <Sparkles className="w-4 h-4 text-amber-400" />
-              <span>LegalTech & FinTech Française • Fondée par Max Esterle</span>
+              <span>LegalTech & FinTech Française • Équipe de 3 cofondateurs</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-[1.08]">
@@ -38,7 +38,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-              Née dans l&apos;Ouest Lyonnais d&apos;une expérience directe sur le terrain immobilier et commercial, <strong>VIGIA</strong> analyse vos contrats, baux, états des lieux et devis d&apos;artisans en 5 secondes pour neutraliser les clauses abusives et les surfacturations.
+              Née d&apos;une expérience directe sur le terrain immobilier et commercial, <strong>VIGIA</strong> analyse vos contrats, baux, états des lieux et devis d&apos;artisans en 5 secondes pour neutraliser les clauses abusives et les surfacturations.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -54,7 +54,7 @@ export default function HomePage() {
                 href="/fondateur"
                 className="px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-bold text-sm inline-flex items-center gap-2 transition"
               >
-                <span>Découvrir Max Esterle & notre mission</span>
+                <span>Découvrir l&apos;équipe & notre mission</span>
               </Link>
             </div>
 
@@ -97,62 +97,6 @@ export default function HomePage() {
                   Courrier recommandé LRAR généré automatiquement avec l&apos;article 22 de la Loi du 6 juillet 1989.
                 </p>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION FONDATEUR : MAX ESTERLE */}
-      <section className="py-16 px-4 bg-slate-900/70 border-y border-white/10">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-12 gap-8 items-center">
-          <div className="md:col-span-5">
-            <div className="relative rounded-3xl overflow-hidden border border-white/15 shadow-xl">
-              <img
-                src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80"
-                alt="Immobilier et architecture Ouest Lyonnais"
-                className="w-full h-80 object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent" />
-              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-                <div>
-                  <div className="text-xs font-black uppercase text-amber-400">Fondateur & Créateur</div>
-                  <div className="text-lg font-black">Max Esterle</div>
-                </div>
-                <span className="px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-xs font-bold flex items-center gap-1">
-                  <MapPin className="w-3.5 h-3.5 text-amber-400" /> Lyon / Ouest Lyonnais
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <div className="md:col-span-7 space-y-4">
-            <span className="px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 text-xs font-black uppercase">
-              Pourquoi j&apos;ai créé VIGIA
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-black leading-snug">
-              « Sur le terrain immobilier dans l&apos;Ouest Lyonnais, j&apos;ai vu trop de locataires, d&apos;acheteurs et de particuliers perdre des centaines d&apos;euros faute de connaître leurs droits. »
-            </h2>
-            <p className="text-sm text-slate-300 leading-relaxed">
-              Je m&apos;appelle <strong>Max Esterle</strong>. En travaillant au quotidien au cœur des transactions immobilières, de la location, de la gestion locative et des pré-états des lieux dans la région lyonnaise (Tassin-la-Demi-Lune, Marcy-l&apos;Étoile et l&apos;Ouest Lyonnais), j&apos;ai constaté une asymétrie flagrante : face à un contrat complexe, un état des lieux de sortie sévère ou un devis d&apos;artisan gonflé, le particulier est souvent démuni.
-            </p>
-            <p className="text-sm text-slate-300 leading-relaxed">
-              J&apos;ai conçu <strong>VIGIA</strong> pour mettre dans la poche de chacun un bouclier immédiat : une plateforme capable de décoder n&apos;importe quel document en 5 secondes, de vérifier les prix réels du marché français et de rédiger la riposte juridique exacte.
-            </p>
-            <div className="pt-2 flex flex-wrap gap-3">
-              <Link
-                href="/fondateur"
-                className="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs inline-flex items-center gap-2 transition"
-              >
-                <span>Lire l&apos;histoire complète de Max Esterle</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-              <Link
-                href="/caution"
-                className="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-xs inline-flex items-center gap-2 transition"
-              >
-                <KeyRound className="w-4 h-4 text-emerald-400" />
-                <span>Tester l&apos;Arbitre de Caution & Pré-État des Lieux</span>
-              </Link>
             </div>
           </div>
         </div>
